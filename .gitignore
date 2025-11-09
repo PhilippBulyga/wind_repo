@@ -1,0 +1,46 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Database
+*.db
+*.sqlite3
+*.ini
+
+# Logs
+logs/
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Uploads
+uploads/
+temp_*.jpg
+
+# OS
+.DS_Store
+Thumbs.db
